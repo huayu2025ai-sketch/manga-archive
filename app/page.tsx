@@ -39,7 +39,7 @@ export default function HomePage() {
   }, []);
   const { toasts, add: addToast, remove: removeToast } = useToast();
 
-  // Load from Supabase on mount; fallback to mock only if Supabase is not configured
+  // Load from Supabase when auth state changes; fallback to mock only if Supabase is not configured
   useEffect(() => {
     let cancelled = false;
     setLoading(true);
@@ -57,7 +57,7 @@ export default function HomePage() {
     return () => {
       cancelled = true;
     };
-  }, []);
+  }, [user?.id]);
 
   const handleSelect = useCallback((series: Series) => {
     setSelectedSeries(series);
