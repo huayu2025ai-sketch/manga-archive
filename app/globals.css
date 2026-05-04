@@ -1,0 +1,66 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --paper-50: #fafaf9;
+  --paper-100: #f5f5f4;
+  --paper-200: #e7e5e4;
+  --paper-300: #d6d3d1;
+  --paper-400: #a8a29e;
+  --paper-500: #78716c;
+  --paper-600: #57534e;
+  --paper-700: #44403c;
+  --paper-800: #292524;
+  --paper-900: #1c1917;
+  --paper-950: #0c0a09;
+}
+
+.dark {
+  --paper-50: #0c0a09;
+  --paper-100: #1c1917;
+  --paper-200: #292524;
+  --paper-300: #44403c;
+  --paper-400: #57534e;
+  --paper-500: #78716c;
+  --paper-600: #a8a29e;
+  --paper-700: #d6d3d1;
+  --paper-800: #e7e5e4;
+  --paper-900: #f5f5f4;
+  --paper-950: #fafaf9;
+}
+
+html {
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+body {
+  background-color: var(--paper-50);
+  color: var(--paper-900);
+}
+
+/* Utility for vertical writing mode used in spine mode */
+.writing-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+}
+
+/* Custom scrollbar for a cleaner look */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+
+::-webkit-scrollbar-thumb {
+  background-color: var(--paper-300);
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background-color: var(--paper-400);
+}
