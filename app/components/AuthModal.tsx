@@ -180,8 +180,8 @@ export function AuthModal({ open, onClose, onSignIn, onSignUp }: AuthModalProps)
             className={cn(
               "flex w-full items-center justify-center gap-1.5 rounded-lg py-2 text-sm font-medium transition-colors",
               loading
-                ? "bg-paper-200 text-paper-400"
-                : "bg-paper-800 text-paper-50 hover:bg-paper-900"
+                ? "bg-paper-200 text-paper-400 dark:bg-paper-700 dark:text-paper-500"
+                : "bg-paper-800 text-paper-50 hover:bg-paper-900 dark:bg-paper-100 dark:text-paper-900 dark:hover:bg-white dark:hover:text-paper-900"
             )}
           >
             {loading && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
