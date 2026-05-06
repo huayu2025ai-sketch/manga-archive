@@ -237,8 +237,8 @@ export function FullscreenAuth({
               className={cn(
                 "group flex w-full items-center justify-center gap-2 rounded-xl py-3 text-sm font-medium transition-all",
                 loading
-                  ? "bg-paper-200 text-paper-400 dark:bg-paper-700 dark:text-paper-500"
-                  : "bg-paper-800 text-paper-50 hover:bg-paper-900 dark:bg-paper-100 dark:text-paper-900 dark:hover:bg-white"
+                  ? "bg-paper-200 text-paper-400 dark:bg-gray-700 dark:text-gray-400"
+                  : "bg-paper-800 text-paper-50 hover:bg-paper-900 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-white dark:hover:text-gray-900"
               )}
             >
               {loading && <Loader2 className="h-4 w-4 animate-spin" />}

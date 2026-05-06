@@ -113,7 +113,7 @@ function Feature({
 }) {
   return (
     <div className="group flex flex-col items-center text-center">
-      <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-paper-200 text-paper-700 transition-colors group-hover:bg-paper-800 group-hover:text-paper-50 dark:bg-paper-800 dark:text-paper-400 dark:group-hover:bg-paper-700">
+      <div className="mb-4 flex h-12 w-12 items-center justify-center rounded-xl bg-paper-200 text-paper-700 transition-colors group-hover:bg-gray-800 group-hover:text-gray-100 dark:bg-paper-800 dark:text-paper-400 dark:group-hover:bg-gray-100 dark:group-hover:text-gray-900">
         <Icon className="h-5 w-5" strokeWidth={1.5} />
       </div>
       <h3 className="mb-1.5 text-sm font-semibold text-paper-900 dark:text-paper-100">
@@ -173,7 +173,7 @@ export function LandingPage({ onSignIn, onSignUp }: LandingPageProps) {
           </button>
           <button
             onClick={openRegister}
-            className="rounded-lg bg-paper-800 px-4 py-2 text-xs font-medium text-paper-50 shadow-sm transition-all hover:bg-paper-900 hover:shadow-md dark:bg-paper-100 dark:text-paper-900 dark:hover:bg-white dark:hover:text-paper-900"
+            className="rounded-lg bg-paper-800 px-4 py-2 text-xs font-medium text-paper-50 shadow-sm transition-all hover:bg-paper-900 hover:shadow-md dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-white dark:hover:text-gray-900"
           >
             开始使用
           </button>
@@ -203,13 +203,13 @@ export function LandingPage({ onSignIn, onSignUp }: LandingPageProps) {
         <div className="mb-14 flex items-center gap-3">
           <button
             onClick={openRegister}
-            className="rounded-xl bg-paper-800 px-6 py-3 text-sm font-medium text-paper-50 shadow-lg shadow-paper-800/20 transition-all hover:bg-paper-900 hover:shadow-xl hover:shadow-paper-800/30 dark:bg-paper-100 dark:text-paper-900 dark:hover:bg-white dark:hover:text-paper-900"
+            className="rounded-xl bg-paper-800 px-6 py-3 text-sm font-medium text-paper-50 shadow-lg shadow-paper-800/20 transition-all hover:bg-paper-900 hover:shadow-xl hover:shadow-paper-800/30 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-white dark:hover:text-gray-900"
           >
             免费注册
           </button>
           <button
             onClick={openLogin}
-            className="rounded-xl border border-paper-200 bg-paper-50 px-6 py-3 text-sm font-medium text-paper-700 transition-all hover:border-paper-300 hover:bg-paper-100 dark:border-paper-700 dark:bg-paper-900 dark:text-paper-300 dark:hover:border-paper-600 dark:hover:bg-paper-800 dark:hover:text-paper-100"
+            className="rounded-xl border border-paper-200 bg-paper-50 px-6 py-3 text-sm font-medium text-paper-700 transition-all hover:border-paper-300 hover:bg-paper-100 dark:border-gray-700 dark:bg-gray-800 dark:text-gray-300 dark:hover:border-gray-600 dark:hover:bg-gray-700 dark:hover:text-gray-100"
           >
             已有账号登录
           </button>
