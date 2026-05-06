@@ -64,14 +64,14 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
       ref={containerRef}
       className="h-full overflow-y-auto"
       style={{
-        backgroundColor: "#14100c",
+        backgroundColor: "var(--shelf-bg)",
         backgroundImage: `
           repeating-linear-gradient(
             90deg,
             transparent,
             transparent 3px,
-            rgba(0,0,0,0.2) 3px,
-            rgba(0,0,0,0.2) 4px
+            rgba(0,0,0,0.06) 3px,
+            rgba(0,0,0,0.06) 4px
           )
         `,
       }}
@@ -81,10 +81,10 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
         <div
           className="relative rounded-md px-4 pt-4 pb-2"
           style={{
-            backgroundColor: "#1e150f",
+            backgroundColor: "var(--shelf-board)",
             boxShadow:
-              "inset 0 0 60px rgba(0,0,0,0.5), 0 12px 40px rgba(0,0,0,0.6)",
-            border: "1px solid rgba(120,80,50,0.25)",
+              "inset 0 0 60px rgba(0,0,0,0.08), 0 12px 40px rgba(0,0,0,0.12)",
+            border: "1px solid rgba(120,80,50,0.15)",
           }}
         >
           {/* Top board */}
@@ -92,9 +92,9 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
             className="absolute -top-3 left-2 right-2 rounded-sm"
             style={{
               height: 10,
-              backgroundColor: "#3d2b1f",
+              backgroundColor: "var(--shelf-top)",
               boxShadow:
-                "inset 0 1px 0 rgba(255,255,255,0.08), 0 4px 12px rgba(0,0,0,0.4)",
+                "inset 0 1px 0 rgba(255,255,255,0.2), 0 4px 12px rgba(0,0,0,0.15)",
             }}
           />
 
@@ -102,8 +102,8 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
           <div
             className="absolute top-2 bottom-2 left-2 w-2.5 rounded-sm"
             style={{
-              backgroundColor: "#2a1d14",
-              boxShadow: "inset -1px 0 2px rgba(0,0,0,0.3)",
+              backgroundColor: "var(--shelf-panel)",
+              boxShadow: "inset -1px 0 2px rgba(0,0,0,0.08)",
             }}
           />
 
@@ -111,8 +111,8 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
           <div
             className="absolute top-2 bottom-2 right-2 w-2.5 rounded-sm"
             style={{
-              backgroundColor: "#2a1d14",
-              boxShadow: "inset 1px 0 2px rgba(0,0,0,0.3)",
+              backgroundColor: "var(--shelf-panel)",
+              boxShadow: "inset 1px 0 2px rgba(0,0,0,0.08)",
             }}
           />
 
@@ -146,11 +146,11 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
                   className="relative w-full"
                   style={{
                     height: SHELF_THICKNESS,
-                    backgroundColor: "#4a3428",
+                    backgroundColor: "var(--shelf-front)",
                     boxShadow: `
-                      inset 0 1px 0 rgba(255,255,255,0.08),
-                      0 6px 12px rgba(0,0,0,0.35),
-                      0 2px 4px rgba(0,0,0,0.25)
+                      inset 0 1px 0 var(--shelf-highlight),
+                      0 6px 12px rgba(0,0,0,0.12),
+                      0 2px 4px rgba(0,0,0,0.08)
                     `,
                     borderRadius: "0 0 2px 2px",
                   }}
@@ -158,14 +158,14 @@ export function SpineMode({ series, onSelect }: SpineModeProps) {
                   {/* Shelf highlight */}
                   <div
                     className="absolute top-0 left-0 right-0 h-px"
-                    style={{ backgroundColor: "rgba(255,255,255,0.06)" }}
+                    style={{ backgroundColor: "var(--shelf-highlight)" }}
                   />
                 </div>
               </div>
             ))}
 
             {shelves.length === 0 && (
-              <div className="flex h-64 items-center justify-center text-sm" style={{ color: "#7a6350" }}>
+              <div className="flex h-64 items-center justify-center text-sm text-paper-400">
                 暂无书籍
               </div>
             )}
@@ -192,7 +192,7 @@ function SpineItem({
       onClick={onClick}
       className={cn(
         "group relative flex flex-col items-center justify-end rounded-t-sm transition-transform duration-200 ease-out",
-        "hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-paper-400 focus:ring-offset-2"
+        "hover:-translate-y-1 focus:outline-none focus:ring-2 focus:ring-paper-500 dark:focus:ring-paper-300 focus:ring-offset-2"
       )}
       style={{ width, height }}
       title={`${series.title} (${series.acquiredVolumes}/${series.totalVolumes})`}

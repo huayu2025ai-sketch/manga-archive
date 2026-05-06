@@ -139,7 +139,7 @@ function CoverCard({
         "group relative flex flex-col overflow-hidden rounded-md text-left",
         "transition-all duration-200 ease-out",
         "hover:-translate-y-1 hover:shadow-cover-hover",
-        "focus:outline-none focus:ring-2 focus:ring-paper-400 focus:ring-offset-2",
+        "focus:outline-none focus:ring-2 focus:ring-paper-500 dark:focus:ring-paper-300 focus:ring-offset-2",
         "shadow-cover"
       )}
     >
@@ -147,7 +147,8 @@ function CoverCard({
       <div
         className={cn(
           "relative flex aspect-[3/4] w-full items-center justify-center overflow-hidden",
-          !series.coverImageUrl && series.coverColor
+          !series.coverImageUrl && series.coverColor,
+          !series.coverImageUrl && "dark:after:absolute dark:after:inset-0 dark:after:bg-black/30"
         )}
       >
         {series.coverImageUrl ? (
@@ -245,7 +246,7 @@ function CoverCard({
             <div
               className={cn(
                 "h-full rounded-full transition-all duration-500",
-                progress === 100 ? "bg-emerald-600" : "bg-paper-600"
+                progress === 100 ? "bg-emerald-600 dark:bg-emerald-500" : "bg-paper-600 dark:bg-paper-400"
               )}
               style={{ width: `${progress}%` }}
             />

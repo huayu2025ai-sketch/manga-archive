@@ -43,14 +43,15 @@ function ToastItemComponent({
       className={cn(
         "flex w-72 items-center gap-3 rounded-lg border bg-paper-50 px-4 py-3 shadow-lg",
         "animate-in slide-in-from-bottom-2 fade-in duration-200",
+        "dark:bg-paper-900",
         borders[toast.type]
       )}
     >
       {icons[toast.type]}
-      <span className="flex-1 text-sm text-paper-800">{toast.message}</span>
+      <span className="flex-1 text-sm text-paper-800 dark:text-paper-100">{toast.message}</span>
       <button
         onClick={() => onRemove(toast.id)}
-        className="rounded p-0.5 text-paper-400 transition-colors hover:bg-paper-200 hover:text-paper-700"
+        className="rounded p-0.5 text-paper-400 transition-colors hover:bg-paper-200 hover:text-paper-700 dark:hover:bg-paper-800 dark:hover:text-paper-200"
       >
         <X className="h-3.5 w-3.5" />
       </button>

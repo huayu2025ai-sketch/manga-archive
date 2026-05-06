@@ -204,7 +204,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                   })
                 }
                 placeholder="封面图 URL"
-                className="flex-1 rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+                className="flex-1 rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
               />
               <label
                 className={cn(
@@ -234,7 +234,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
               <input
                 value={series.title}
                 onChange={(e) => update({ title: e.target.value })}
-                className="w-full border-b border-paper-200 bg-transparent px-0 py-1 text-2xl font-bold text-paper-900 focus:border-paper-500 focus:outline-none"
+                className="w-full border-b border-paper-200 bg-transparent dark:border-paper-700 px-0 py-1 text-2xl font-bold text-paper-900 focus:border-paper-500 focus:outline-none"
               />
             </div>
 
@@ -245,7 +245,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                 <input
                   value={series.author}
                   onChange={(e) => update({ author: e.target.value })}
-                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
                 />
               </div>
               <div>
@@ -253,7 +253,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                 <input
                   value={series.publisher}
                   onChange={(e) => update({ publisher: e.target.value })}
-                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
                 />
               </div>
               <div>
@@ -265,7 +265,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                       versionType: e.target.value as Series["versionType"],
                     })
                   }
-                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
                 >
                   {["单行本", "完全版", "新装版", "文库版", "爱藏版", "大漫版"].map(
                     (v) => (
@@ -283,7 +283,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                   onChange={(e) =>
                     update({ status: e.target.value as Series["status"] })
                   }
-                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
                 >
                   {["收集中", "已完结", "缺失"].map((v) => (
                     <option key={v} value={v}>
@@ -302,7 +302,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                       publishedDate: e.target.value || undefined,
                     })
                   }
-                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
                 />
               </div>
               <div>
@@ -315,7 +315,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                       purchaseDate: e.target.value || undefined,
                     })
                   }
-                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="mt-0.5 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm font-medium text-paper-900 focus:border-paper-500 focus:outline-none"
                 />
               </div>
             </div>
@@ -339,7 +339,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                     })
                   }
                   placeholder="书架"
-                  className="flex-1 rounded border border-paper-200 bg-paper-50 px-2 py-1.5 text-sm focus:border-paper-500 focus:outline-none"
+                  className="flex-1 rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1.5 text-sm focus:border-paper-500 focus:outline-none"
                 />
                 <input
                   value={series.location?.layer || ""}
@@ -353,7 +353,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                     })
                   }
                   placeholder="层"
-                  className="w-16 rounded border border-paper-200 bg-paper-50 px-2 py-1.5 text-sm text-center focus:border-paper-500 focus:outline-none"
+                  className="w-16 rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1.5 text-sm text-center focus:border-paper-500 focus:outline-none"
                 />
                 <input
                   value={series.location?.grid || ""}
@@ -367,7 +367,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                     })
                   }
                   placeholder="格"
-                  className="w-16 rounded border border-paper-200 bg-paper-50 px-2 py-1.5 text-sm text-center focus:border-paper-500 focus:outline-none"
+                  className="w-16 rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1.5 text-sm text-center focus:border-paper-500 focus:outline-none"
                 />
               </div>
             </div>
@@ -434,7 +434,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
 
             {/* Physical status */}
             {series.physical && (
-              <div className="mt-6 rounded-xl border border-paper-200 bg-paper-50 p-4">
+              <div className="mt-6 rounded-xl border border-paper-200 bg-paper-50 dark:border-paper-700 p-4">
                 <div className="mb-3 flex items-center gap-2 text-sm font-medium text-paper-700">
                   <Bookmark className="h-4 w-4" />
                   <span>物理状态</span>
@@ -525,7 +525,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                         acquiredVolumes: parseInt(e.target.value) || 0,
                       })
                     }
-                    className="mt-1 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
+                    className="mt-1 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
                   />
                 </div>
                 <div>
@@ -538,7 +538,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                         totalVolumes: parseInt(e.target.value) || 1,
                       })
                     }
-                    className="mt-1 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
+                    className="mt-1 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
                   />
                 </div>
               </div>
@@ -546,7 +546,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                 <div
                   className={cn(
                     "h-full rounded-full transition-all duration-500",
-                    progress === 100 ? "bg-emerald-600" : "bg-paper-800"
+                    progress === 100 ? "bg-emerald-600 dark:bg-emerald-500" : "bg-paper-800 dark:bg-paper-500"
                   )}
                   style={{ width: `${progress}%` }}
                 />
@@ -570,7 +570,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                         : undefined,
                     })
                   }
-                  className="mt-1 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
+                  className="mt-1 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
                 />
               </div>
               <div>
@@ -580,7 +580,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                   onChange={(e) =>
                     update({ currency: e.target.value as Series["currency"] })
                   }
-                  className="mt-1 w-full rounded border border-paper-200 bg-paper-50 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
+                  className="mt-1 w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-2 py-1 text-sm focus:border-paper-500 focus:outline-none"
                 >
                   <option value="TWD">TWD</option>
                   <option value="HKD">HKD</option>
@@ -629,7 +629,7 @@ export function DetailPanel({ series, onClose, onUpdate, onDelete }: DetailPanel
                   update({ tags: [...selected, ...custom] });
                 }}
                 placeholder="自定义标签，用逗号分隔"
-                className="w-full rounded border border-paper-200 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+                className="w-full rounded border border-paper-200 bg-paper-50 dark:border-paper-700 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
               />
             </div>
 
@@ -739,25 +739,25 @@ function VolumeForm({
         placeholder="卷号"
         value={volNumber}
         onChange={(e) => setVolNumber(e.target.value)}
-        className="rounded border border-paper-300 px-2 py-1.5 text-xs focus:border-paper-500 focus:outline-none"
+        className="rounded border border-paper-300 px-2 py-1.5 text-xs dark:border-paper-600 focus:border-paper-500 focus:outline-none"
         required
       />
       <input
         placeholder="ISBN"
         value={isbn}
         onChange={(e) => setIsbn(e.target.value)}
-        className="rounded border border-paper-300 px-2 py-1.5 text-xs focus:border-paper-500 focus:outline-none"
+        className="rounded border border-paper-300 px-2 py-1.5 text-xs dark:border-paper-600 focus:border-paper-500 focus:outline-none"
       />
       <input
         placeholder="价格"
         value={price}
         onChange={(e) => setPrice(e.target.value)}
-        className="rounded border border-paper-300 px-2 py-1.5 text-xs focus:border-paper-500 focus:outline-none"
+        className="rounded border border-paper-300 px-2 py-1.5 text-xs dark:border-paper-600 focus:border-paper-500 focus:outline-none"
       />
       <select
         value={currency}
         onChange={(e) => setCurrency(e.target.value as Volume["currency"])}
-        className="rounded border border-paper-300 px-2 py-1.5 text-xs focus:border-paper-500 focus:outline-none"
+        className="rounded border border-paper-300 px-2 py-1.5 text-xs dark:border-paper-600 focus:border-paper-500 focus:outline-none"
       >
         <option value="TWD">TWD</option>
         <option value="HKD">HKD</option>
@@ -767,14 +767,14 @@ function VolumeForm({
         placeholder="品相 0-5"
         value={grade}
         onChange={(e) => setGrade(e.target.value)}
-        className="rounded border border-paper-300 px-2 py-1.5 text-xs focus:border-paper-500 focus:outline-none"
+        className="rounded border border-paper-300 px-2 py-1.5 text-xs dark:border-paper-600 focus:border-paper-500 focus:outline-none"
       />
       <input
         type="date"
         placeholder="购入日期"
         value={date}
         onChange={(e) => setDate(e.target.value)}
-        className="rounded border border-paper-300 px-2 py-1.5 text-xs focus:border-paper-500 focus:outline-none"
+        className="rounded border border-paper-300 px-2 py-1.5 text-xs dark:border-paper-600 focus:border-paper-500 focus:outline-none"
       />
       <div className="col-span-2 flex gap-2">
         <button
@@ -805,7 +805,7 @@ function VolumeRow({
   onDelete: (id: string) => void;
 }) {
   return (
-    <div className="flex items-center gap-3 rounded-lg border border-paper-200 bg-paper-50 px-3 py-2 text-sm">
+    <div className="flex items-center gap-3 rounded-lg border border-paper-200 bg-paper-50 dark:border-paper-700 px-3 py-2 text-sm">
       <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded bg-paper-200 text-xs font-bold text-paper-700">
         {volume.volNumber}
       </span>

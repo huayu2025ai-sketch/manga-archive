@@ -14,6 +14,13 @@
   --paper-800: #292524;
   --paper-900: #1c1917;
   --paper-950: #0c0a09;
+
+  --shelf-bg: #f5f0eb;
+  --shelf-board: #e8e0d6;
+  --shelf-panel: #ddd5ca;
+  --shelf-top: #c9bfb3;
+  --shelf-front: #d5ccc0;
+  --shelf-highlight: rgba(255,255,255,0.5);
 }
 
 .dark {
@@ -28,6 +35,13 @@
   --paper-800: #e7e5e4;
   --paper-900: #f5f5f4;
   --paper-950: #fafaf9;
+
+  --shelf-bg: #14100c;
+  --shelf-board: #1e150f;
+  --shelf-panel: #2a1d14;
+  --shelf-top: #3d2b1f;
+  --shelf-front: #4a3428;
+  --shelf-highlight: rgba(255,255,255,0.06);
 }
 
 html {
@@ -63,4 +77,12 @@ body {
 
 ::-webkit-scrollbar-thumb:hover {
   background-color: var(--paper-400);
+}
+
+.dark ::-webkit-scrollbar-thumb {
+  background-color: var(--paper-700);
+}
+
+.dark ::-webkit-scrollbar-thumb:hover {
+  background-color: var(--paper-600);
 }

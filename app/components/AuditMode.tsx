@@ -255,7 +255,7 @@ export function AuditMode({ series, onSelect, onImport, onDelete, sort, onSortCh
                 setFilters((f) => ({ ...f, title: e.target.value }))
               }
               placeholder="输入书名筛选"
-              className="rounded-md border border-paper-300 bg-paper-50 px-2 py-1 text-xs text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+              className="rounded-md border border-paper-300 bg-paper-50 dark:border-paper-600 px-2 py-1 text-xs text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
             />
             {filters.title && (
               <button
@@ -277,7 +277,7 @@ export function AuditMode({ series, onSelect, onImport, onDelete, sort, onSortCh
                 setFilters((f) => ({ ...f, author: e.target.value }))
               }
               placeholder="输入作者名筛选"
-              className="rounded-md border border-paper-300 bg-paper-50 px-2 py-1 text-xs text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+              className="rounded-md border border-paper-300 bg-paper-50 dark:border-paper-600 px-2 py-1 text-xs text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
             />
             {filters.author && (
               <button
@@ -500,7 +500,7 @@ export function AuditMode({ series, onSelect, onImport, onDelete, sort, onSortCh
                     <div
                       className={cn(
                         "h-full rounded-full transition-all",
-                        progress === 100 ? "bg-emerald-600" : "bg-paper-600"
+                        progress === 100 ? "bg-emerald-600 dark:bg-emerald-500" : "bg-paper-600 dark:bg-paper-400"
                       )}
                       style={{ width: `${progress}%` }}
                     />

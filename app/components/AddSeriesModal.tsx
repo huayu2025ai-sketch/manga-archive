@@ -155,7 +155,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                       updateForm({ coverImageUrl: e.target.value })
                     }
                     placeholder="https://..."
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
                   />
                 </div>
                 <div className="flex flex-col justify-end">
@@ -204,7 +204,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                   value={form.title}
                   onChange={(e) => updateForm({ title: e.target.value })}
                   placeholder="书名"
-                  className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                  className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                 />
               </div>
 
@@ -218,7 +218,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                     value={form.author}
                     onChange={(e) => updateForm({ author: e.target.value })}
                     placeholder="作者"
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   />
                 </div>
                 <div className="space-y-1">
@@ -231,7 +231,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                       updateForm({ publisher: e.target.value })
                     }
                     placeholder="出版社"
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   />
                 </div>
               </div>
@@ -249,7 +249,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                         versionType: e.target.value as Series["versionType"],
                       })
                     }
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   >
                     {[
                       "单行本",
@@ -276,7 +276,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                         status: e.target.value as Series["status"],
                       })
                     }
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   >
                     {["收集中", "已完结", "缺失"].map((v) => (
                       <option key={v} value={v}>
@@ -300,7 +300,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                       updateForm({ totalVolumes: e.target.value })
                     }
                     placeholder="0"
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   />
                 </div>
                 <div className="space-y-1">
@@ -314,7 +314,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                       updateForm({ acquiredVolumes: e.target.value })
                     }
                     placeholder="0"
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   />
                 </div>
               </div>
@@ -361,7 +361,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                     updateForm({ tags: [...selected, ...custom] });
                   }}
                   placeholder="自定义标签，用逗号分隔"
-                  className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+                  className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
                 />
               </div>
 
@@ -435,7 +435,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                       updateForm({ totalCost: e.target.value })
                     }
                     placeholder="0"
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   />
                 </div>
                 <div className="space-y-1">
@@ -449,7 +449,7 @@ export function AddSeriesModal({ open, onClose, onAdd }: AddSeriesModalProps) {
                         currency: e.target.value as Series["currency"],
                       })
                     }
-                    className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
+                    className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 focus:border-paper-500 focus:outline-none"
                   >
                     <option value="TWD">TWD</option>
                     <option value="HKD">HKD</option>

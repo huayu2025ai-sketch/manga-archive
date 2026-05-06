@@ -139,7 +139,7 @@ export function AuthModal({ open, onClose, onSignIn, onSignUp }: AuthModalProps)
               value={email}
               onChange={(e) => setEmail(e.target.value)}
               placeholder="you@example.com"
-              className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+              className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
               required
             />
           </div>
@@ -153,7 +153,7 @@ export function AuthModal({ open, onClose, onSignIn, onSignUp }: AuthModalProps)
               value={password}
               onChange={(e) => setPassword(e.target.value)}
               placeholder="••••••••"
-              className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+              className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
               required
             />
           </div>
@@ -168,7 +168,7 @@ export function AuthModal({ open, onClose, onSignIn, onSignUp }: AuthModalProps)
                 value={confirm}
                 onChange={(e) => setConfirm(e.target.value)}
                 placeholder="••••••••"
-                className="w-full rounded-lg border border-paper-300 bg-paper-50 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
+                className="w-full rounded-lg border border-paper-300 bg-paper-50 dark:border-paper-600 px-3 py-2 text-sm text-paper-900 placeholder:text-paper-400 focus:border-paper-500 focus:outline-none"
                 required
               />
             </div>
@@ -180,8 +180,8 @@ export function AuthModal({ open, onClose, onSignIn, onSignUp }: AuthModalProps)
             className={cn(
               "flex w-full items-center justify-center gap-1.5 rounded-lg py-2 text-sm font-medium transition-colors",
               loading
-                ? "bg-paper-200 text-paper-400 dark:bg-gray-700 dark:text-gray-400"
-                : "bg-paper-800 text-paper-50 hover:bg-paper-900 dark:bg-gray-800 dark:text-gray-100 dark:hover:bg-white dark:hover:text-gray-900"
+                ? "bg-paper-200 text-paper-400 dark:bg-paper-800 dark:text-paper-500"
+                : "bg-paper-800 text-paper-50 hover:bg-paper-900 dark:bg-paper-800 dark:text-paper-100 dark:hover:bg-paper-700"
             )}
           >
             {loading && <Loader2 className="h-3.5 w-3.5 animate-spin" />}
