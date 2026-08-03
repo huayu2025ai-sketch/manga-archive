@@ -13,14 +13,16 @@
 - **物理坐标**：书柜 / 箱体 → 层 → 格 三维定位
 - **批量导入**：粘贴文本批量录入 ISBN
 - **Command Palette**：`Cmd / Ctrl + K` 检索作品、切换视图、快速录入
+- **暗色模式**：完整支持，与亮色模式样式一致
 - **乐观更新**：UI 即时响应，后台异步同步 Supabase；离线/未配置时降级到内置 Mock 数据
 
 ## 技术栈
 
 - Next.js 14（App Router）+ TypeScript（strict）
-- Tailwind CSS + 自定义 `paper-*` 色板（亮/暗模式）
+- Tailwind CSS + 自定义 `paper-*` 色板（亮/暗模式，class 切换）
 - Supabase（PostgreSQL + Auth + Storage）
-- TanStack Virtual
+- TanStack Virtual（虚拟滚动）
+- Noto Sans TC（Google Fonts 加载，繁体中文）
 
 ## 本地开发
 
