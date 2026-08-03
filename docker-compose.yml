@@ -23,6 +23,18 @@ services:
       retries: 3
       start_period: 10s
 
+  # Supabase Free projects may pause after a long period of low database
+  # activity. This sidecar sends a lightweight read request twice a day.
+  supabase-keepalive:
+    build:
+      context: ./keepalive
+      dockerfile: Dockerfile
+    container_name: manga-archive-supabase-keepalive
+    restart: unless-stopped
+    environment:
+      SUPABASE_URL: ${NEXT_PUBLIC_SUPABASE_URL}
+      SUPABASE_ANON_KEY: ${NEXT_PUBLIC_SUPABASE_ANON_KEY}
+
 networks:
   npm-network:
     external: true

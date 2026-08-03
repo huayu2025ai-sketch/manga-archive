@@ -66,7 +66,26 @@ docker compose up -d
 
 > ⚠️ **`NEXT_PUBLIC_*` 是构建时常量**：Dockerfile 在 builder 阶段读取 `ARG` 并烘焙进 client bundle。**修改 Supabase URL/Key 后必须 `--no-cache` 重建镜像**，仅改 container env 不会生效。
 
+Compose 同时会启动 `supabase-keepalive` 保活容器，每 12 小时向 Supabase 的 `series` 表发起一次只读请求，降低 Free Plan 项目因长期低活跃而被暂停的概率。请确保 `docker compose` 使用的 `.env` 文件中包含 `NEXT_PUBLIC_SUPABASE_URL` 和 `NEXT_PUBLIC_SUPABASE_ANON_KEY`；如果配置写在 `.env.local`，请使用 `docker compose --env-file .env.local ...` 启动。
+
+```bash
+docker compose up -d --build
+docker compose logs -f supabase-keepalive
+```
+
 > `docker-compose.yml` 默认接入外部网络 `npm-network`（供 Nginx Proxy Manager 反向代理）。无 NPM 时，请删除 `networks` 段或改用自建网络，并自行映射端口。
+
+### Vercel 部署
+
+项目包含 Vercel Cron 保活接口：`/api/cron/supabase-keepalive`。在 Vercel Production 环境配置以下变量后重新部署：
+
+| 变量 | 说明 |
+|---|---|
+| `NEXT_PUBLIC_SUPABASE_URL` | Supabase 项目 URL |
+| `NEXT_PUBLIC_SUPABASE_ANON_KEY` | Supabase 匿名密钥 |
+| `CRON_SECRET` | 用于验证 Cron 请求的随机密钥 |
+
+`vercel.json` 会配置每天 03:00 UTC（北京时间 11:00）执行一次。Cron 只在 Production 部署中执行；Vercel Hobby 方案的定时任务最低间隔为每天一次。
 
 ## 环境变量
 
